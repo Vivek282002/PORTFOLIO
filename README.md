@@ -2,7 +2,7 @@
 
 This is my personal portfolio website, created using Lovable and customized to showcase my skills, projects, and experience. The design and content have been tailored to reflect my personal brand and style.
 
-**URL**: 
+**URL**: https://portfolio-ten-hazel-56.vercel.app/
 
 ## How can I edit this code?
 
