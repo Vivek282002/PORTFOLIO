@@ -201,7 +201,7 @@ export function Contact() {
                     variant="secondary"
                     className="bg-white/20 hover:bg-white/30 text-white border-white/30"
                   >
-                  <a href="https://drive.google.com/file/d/1UwdnO0DemaJ9yXpCYZIjQoAZvx8MXIwB/view?usp=sharing">  Check Resume </a>
+                  <a href="https://drive.google.com/file/d/1fdZlu_Ee0g-YlMH8PuIX0oeC5IZ_JU8J/view?usp=sharing">  Check Resume </a>
                   </Button>
                 </CardContent>
               </Card>

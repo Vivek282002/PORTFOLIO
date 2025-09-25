@@ -24,7 +24,7 @@ export function About() {
             About <span className="bg-gradient-primary bg-clip-text text-transparent">Me</span>
           </h2>
           <p className="text-xl text-foreground/80 max-w-2xl mx-auto">
-            Recent BTech Computer Science Engineering graduate passionate about frontend development
+            Recent BTech Computer Science Engineering graduate passionate about full stack development
           </p>
         </motion.div>
 
@@ -40,15 +40,14 @@ export function About() {
                 <h3 className="text-2xl font-semibold mb-6">My Journey</h3>
                 <div className="space-y-4 text-foreground/80">
                   <p>
-                    I'm a recent 2025 BTech Computer Science Engineering graduate with a 
-                    <span className="text-primary font-semibold"> 8.1 CGPA</span>, passionate about 
+                    I'm a recent 2025 BTech Computer Science Engineering graduate passionate about 
                     creating beautiful and functional web applications.
                   </p>
                   <p>
                     Through out my academic journey, I've mastered modern web technologies including 
-                    <span className="text-primary font-semibold"> React, JavaScript, Redux</span>, and 
-                    various UI frameworks like <span className="text-primary font-semibold"> Material UI, ShadCn</span>. I've built multiple projects that showcase my ability to 
-                    create responsive, user-friendly interfaces.
+                    <span className="text-primary font-semibold"> React, JavaScript, Redux,Node,Express,REST APIs</span>, and 
+                    various UI frameworks like <span className="text-primary font-semibold"> Material UI</span>.And also worked with  databases like <span className="text-primary font-semibold"> MySQL, MongoDB</span>.
+                      I've built multiple projects that showcase my ability to create responsive, user-friendly interfaces.
                   </p>
                   <p>
                     Currently based in <span className="text-primary font-semibold">Bangalore</span>, 

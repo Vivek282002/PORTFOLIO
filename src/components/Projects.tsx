@@ -6,6 +6,15 @@ import { ExternalLink, Github } from "lucide-react"
 
 export function Projects() {
   const projects = [
+     {
+      title: "Wanderlust – Full Stack Web App (Airbnb Clone)",
+      description: "Developed a property listing and booking platform with authentication, Mapbox integration for locations, and Cloudinary for image storage, built using Node.js, Express, MongoDB, and EJS.",
+      image: "/screenshots/home.png",
+      technologies: ["Node.js", "Express", "Bootsrap", "MongoDB", "MapBox", "Cloudinary"],
+      liveDemo: "https://wanderlust-rkzn.onrender.com/",
+      github: "https://github.com/Vivek282002/WanderLust",
+      featured: true
+    },
     {
       title: "Agency.AI",
       description: "A modern marketing agency landing page with dark mode, showcasing digital transformation services. Features smooth animations and professional design with contact form integration.",
@@ -13,7 +22,7 @@ export function Projects() {
       technologies: ["React", "Tailwind CSS", "Framer Motion", "Web3Forms", "Dark Mode"],
       liveDemo: "https://agency-opal-xi.vercel.app/",
       github: "https://github.com/Vivek282002/AGENCY",
-      featured: true
+      featured: false
     },
     {
       title: "SnapServe",

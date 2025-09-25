@@ -13,6 +13,13 @@ export function Skills() {
       color: "bg-blue-500/10 text-blue-500 border-blue-500/30"
     },
     {
+      title: "Backend Development",
+      skills: [
+        "Node", "Express", "MySql", "MongoDB", "REST APIs", "Authentication", "Authorization"
+      ],
+      color: "bg-blue-500/10 text-blue-500 border-blue-500/30"
+    },
+    {
       title: "State Management & Tools",
       skills: [
         "Redux", "Git", "Version Control", "Responsive Design", 
@@ -23,7 +30,7 @@ export function Skills() {
     {
       title: "Integration & Forms",
       skills: [
-        "Web3Forms", "OpenWeather API", "Dark Mode Implementation",
+        "MapBox", "Cloudinary", "Web3Forms", "OpenWeather API", "Dark Mode Implementation",
         "Component Libraries"
       ],
       color: "bg-purple-500/10 text-purple-500 border-purple-500/30"

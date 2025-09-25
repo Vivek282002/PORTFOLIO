@@ -66,8 +66,8 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-xl sm:text-2xl text-foreground/80 mb-8 max-w-2xl mx-auto"
           >
-            BTech CSE Graduate with 8.1 CGPA | Passionate about creating beautiful, 
-            interactive web experiences using React, JavaScript, and modern frameworks.
+            BTech CSE Graduate | Passionate about creating beautiful, 
+            interactive web experiences using React, JavaScript, Node, Express and modern frameworks.
           </motion.p>
 
           <motion.div
